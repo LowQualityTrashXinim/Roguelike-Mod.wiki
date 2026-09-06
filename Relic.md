@@ -1,2 +1,2 @@
-The following will lead you to relic and inner stats 
+The following will lead you to all of relic's description and inner stats and inner value along with additional note if have
 [link](https://docs.google.com/spreadsheets/d/1ftr4wnLNPotlG9t_gqe7LfumuPE9lNMyxiz65UN07NM/edit?gid=1192361932#gid=1192361932)
