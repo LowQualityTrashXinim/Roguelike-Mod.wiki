@@ -1,0 +1,1 @@
+The following link will lead you to relic and inner stats
